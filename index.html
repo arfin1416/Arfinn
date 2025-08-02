@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arfin Rahman Nirjona - Portfolio</title>
+  <meta name="description" content="Portfolio of Arfin Rahman Nirjona - Graphic Designer & Digital Marketer specializing in banners, logos, and digital marketing strategies." />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #001f4d; /* Navy Blue background */
+      color: #ffffff; /* White text */
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #003366; /* Darker navy */
+      color: #ffffff;
+      padding: 1rem 2rem;
+      position: relative;
+      max-width: 1200px;
+      margin: 0 auto;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 1.8rem;
+    }
+
+    .menu-icon {
+      position: absolute;
+      right: 1rem;
+      top: 1rem;
+      cursor: pointer;
+      display: none;
+      color: #ffffff;
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    nav ul li a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #66b2ff; /* Light blue on hover */
+      text-decoration: underline;
+    }
+
+    .hero {
+      background-color: #00264d; /* Slightly lighter navy */
+      color: #ffffff;
+      text-align: center;
+      padding: 3rem 1rem;
+      max-width: 900px;
+      margin: 2rem auto;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero img {
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 4px solid #66b2ff; /* Light blue border */
+      margin-bottom: 1rem;
+      box-shadow: 0 0 10px #66b2ff;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .hero h2 {
+      font-size: 1.3rem;
+      color: #99ccff;
+      font-weight: 500;
+    }
+
+    section {
+      padding: 2rem 1rem;
+      max-width: 1000px;
+      margin: 0 auto 3rem;
+      background-color: #003366;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #cce6ff;
+      font-weight: 700;
+    }
+
+    #services ul {
+      list-style-type: disc;
+      margin-left: 2rem;
+      padding: 0.5rem 0;
+      color: #cce6ff;
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .grid img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(102, 178, 255, 0.6);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .grid img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(102, 178, 255, 0.9);
+    }
+
+    #contact p {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #99ccff;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #003366;
+      color: #cce6ff;
+      font-weight: 500;
+      box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.6);
+    }
+
+    @media (max-width: 768px) {
+      .menu-icon {
+        display: block;
+      }
+
+      nav ul {
+        flex-direction: column;
+        display: none;
+        background: #003366;
+        position: absolute;
+        right: 0;
+        top: 60px;
+        width: 200px;
+        border-radius: 0 0 0 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+        z-index: 10;
+      }
+
+      nav ul.show {
+        display: flex;
+      }
+
+      nav ul li {
+        margin: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Arfin Rahman Nirjona</h1>
+    <div
+      class="menu-icon"
+      onclick="document.querySelector('nav ul').classList.toggle('show')"
+    >
+      <i class="fas fa-bars"></i>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#banner">Banner</a></li>
+        <li><a href="#visiting">Visiting Cards</a></li>
+        <li><a href="#logo">Logos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img
+      src="https://github.com/arfin1416/Arfin-Portfolio/blob/main/self%20intro.png?raw=true"
+      alt="Profile Photo of Arfin Rahman Nirjona"
+    />
+    <h1>Arfin Rahman Nirjona</h1>
+    <h2>Graphic Designer & Digital Marketer</h2>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      Hello! I'm Arfin Rahman Nirjona — a passionate and creative graphic
+      designer and digital marketer with a strong eye for detail and aesthetics.
+      I specialize in blending compelling visuals with strategic marketing to
+      create meaningful brand experiences. With over a year of hands-on
+      experience in both fields, I help brands communicate their message
+      effectively through impactful designs and smart digital strategies.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">My Services</h2>
+    <ul>
+      <li>Banner Design</li>
+      <li>Logo Design</li>
+      <li>Visiting Card Design</li>
+      <li>Social Media Post Design</li>
+      <li>Digital Marketing</li>
+    </ul>
+  </section>
+
+  <section id="banner">
+    <h2 class="section-title">Banner Designs</h2>
+    <div class="grid">
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/Dark%20Gray%20Simple%20Product%20Catalog%20Instagram%20Post.png?raw=true"
+        alt="Dark Gray Simple Product Catalog Instagram Post"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/501218305_1033841138857735_6554678662204562242_n%20(1).jpg?raw=true"
+        alt="Banner design example 2"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/501578357_1031021572473025_6898991324785832174_n.jpg?raw=true"
+        alt="Banner design example 3"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/504910220_1035799835328532_401736551772320375_n.jpg?raw=true"
+        alt="Banner design example 4"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/504968921_1036493541925828_4985732143706365250_n.jpg?raw=true"
+        alt="Banner design example 5"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/505423764_1037446511830531_6905111654038516964_n.jpg?raw=true"
+        alt="Banner design example 6"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/505637568_1038185698423279_5800154114684449580_n.jpg?raw=true"
+        alt="Banner design example 7"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/505779609_1038185731756609_3069754049610594787_n.jpg?raw=true"
+        alt="Banner design example 8"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/518370607_1066715652236950_1574140420428361701_n.jpg?raw=true"
+        alt="Banner design example 9"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/519607162_1066488172259698_1767432667807031258_n.jpg?raw=true"
+        alt="Banner design example 10"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/Dark%20Brown%20Minimalist%20Boho%20Aesthetic%20Style%20Restock%20Rattan%20Bag%20Instagram%20Post.png?raw=true"
+        alt="Dark Brown Minimalist Boho Aesthetic Instagram Post"
+      />
+    </div>
+  </section>
+
+  <section id="visiting">
+    <h2 class="section-title">Visiting Cards</h2>
+    <div class="grid">
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/500453080_122166332282572421_1758112412300383338_n.jpg?raw=true"
+        alt="Visiting card design 1"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/509441327_122166402392572421_5315134845118935244_n.jpg?raw=true"
+        alt="Visiting card design 2"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/509441787_122166402446572421_1601153095239075942_n.jpg?raw=true"
+        alt="Visiting card design 3"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/509444613_122166332306572421_8737774435040828098_n.jpg?raw=true"
+        alt="Visiting card design 4"
+      />
+    </div>
+  </section>
+
+  <section id="logo">
+    <h2 class="section-title">Logos</h2>
+    <div class="grid">
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/59938503-06a2-4f64-afec-ffe0760ea2c1.png?raw=true"
+        alt="Logo design 1"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/511276412_122167257956572421_9157560612022887145_n.jpg?raw=true"
+        alt="Logo design 2"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/511570554_122167257848572421_1859254425232110349_n.jpg?raw=true"
+        alt="Logo design 3"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/509440048_122166332240572421_6137165903450603955_n.jpg?raw=true"
+        alt="Logo design 4"
+      />
+      <img
+        src="https://github.com/arfin1416/A.R-Nirjona/blob/main/508598814_122166343106572421_3496264930710069778_n.jpg?raw=true"
+        alt="Logo design 5"
+      />
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p>
+      Email: arnir1416@gmail.com<br />
+      Location: Rangpur, Bangladesh
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Arfin Rahman Nirjona. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
